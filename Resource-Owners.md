@@ -5,7 +5,7 @@ You can get a ResourceOwner by getting the owner of a resource:
 ```java
 resource.getOwner();
 ```
-Or casting from a User or Team:
+Or casting from a [User](https://github.com/SuperLegoLuis/SongodaApi/wiki/Users) or Team:
 ```java
 (ResourceOwner) user;
 ```
@@ -30,4 +30,4 @@ Returns the support/contact details.
 ### getResources()
 Returns a list of [Resources](https://github.com/SuperLegoLuis/SongodaApi/wiki/Resources) that the User/Team owns.
 ### getType()
-Returns the type of ResourceOwner, this can return `TEAM` or `USER`.
+Returns the type of ResourceOwner, this can return `TEAM` or [User](https://github.com/SuperLegoLuis/SongodaApi/wiki/Users).
