@@ -9,3 +9,25 @@ Or casting from a User or Team:
 ```java
 (ResourceOwner) user;
 ```
+
+## Using ResourceOwners
+### getId()
+Returns the ID
+### getSlug()
+Returns the slug found in the URL(s)
+### getCover()
+Returns the URL of the cover image.
+### getLocation()
+Returns the specified location.
+### getGithub()
+Returns the provided GitHub URL.
+### getTwitter()
+Returns the provided Twitter URL.
+### getWebsite()
+Returns the provided website.
+### getSupport()
+Returns the support/contact details.
+### getResources()
+Returns a list of [Resources](https://github.com/SuperLegoLuis/SongodaApi/wiki/Resources) that the User/Team owns.
+### getType()
+Returns the type of ResourceOwner, this can return `TEAM` or `USER`.
