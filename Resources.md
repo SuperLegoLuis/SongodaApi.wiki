@@ -58,7 +58,7 @@ Returns the URL of the resource's page.
 ### getType()
 Returns the type of the resource. (Example: `ResourceType.PLUGIN`)
 ### getJars()
-Returns a list of uploaded files. `getJars().get(0)` returns the lastest file.
+Returns a list of [jars](https://github.com/SuperLegoLuis/SongodaApi/wiki/Jars-(Files)). `getJars().get(0)` returns the lastest file.
 ### getReviewsList()
 Returns a list of `Review`s.
 ### getPayments(String apiKey)
