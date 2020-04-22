@@ -35,4 +35,4 @@ Returns true if the user has Songoda Plus.
 Returns a list of Posts that other users have posted on this user's profile.
 
 ### More Methods
-More methods have been inherited from ResourceOwner.
+More methods have been inherited from [ResourceOwner](https://github.com/SuperLegoLuis/SongodaApi/wiki/Resource-Owners).
