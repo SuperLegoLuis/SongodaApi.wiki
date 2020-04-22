@@ -31,8 +31,10 @@ Returns the price of the resource, returns 0 if it's free.
 Returns the number of views the resource's page has had.
 ### getBanner()
 Returns the URL of the resource's banner.
-### getBody()
+### getBodyBBCode()
 Returns the BBCode of the plugin's main text area.
+### getBodyHTML()
+Returns the HTML of the plugin's main text area.
 ### getCurrency()
 Returns the currency that the resource uses for payments (Example: `GBP`)
 ### getDescription()
