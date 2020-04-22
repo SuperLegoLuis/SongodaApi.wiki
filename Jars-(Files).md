@@ -18,7 +18,7 @@ Returns the size of the jar. (Example: `47KB`)
 ### getCreatedAt()
 Returns a `long` stating when the jar was first uploaded.
 ### getUploadedBy()
-Returns the User that uploaded the jar.
+Returns the [User](https://github.com/SuperLegoLuis/SongodaApi/wiki/Users) that uploaded the jar.
 ### getMinecraftVersions()
 Returns a list of working Minecraft versions.
 ### getUrl()
