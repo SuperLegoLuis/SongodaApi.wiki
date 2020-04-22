@@ -9,7 +9,8 @@ Resource.fromSlug("slug");
 To get all of your resources, you can use:
 ```java
 Resource.myResources("apiKey");
-```(Your API Key can be found in your account settings)
+```
+(Your API Key can be found in your account settings)
 To get all resources with a search term, you can use: (Currently Broken)
 ```java
 Resource.fromName("Search Term");
