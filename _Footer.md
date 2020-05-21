@@ -1,1 +1,1 @@
-Download the jar [here](https://github.com/SuperLegoLuis/SongodaApi/releases).
+Use Maven [here](https://github.com/SuperLegoLuis/SongodaApi).
