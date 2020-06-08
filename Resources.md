@@ -9,7 +9,7 @@ To get all of your resources, you can use: (Your API Key can be found in your ac
 ```java
 Resource.myResources("apiKey");
 ```
-To get all resources with a search term, you can use: (Currently Broken)
+To get all resources with a search term, you can use:
 ```java
 Resource.fromName("Search Term");
 ```
@@ -17,7 +17,7 @@ Resource.fromName("Search Term");
 ## Using Resources
 ### getId()
 Returns the ID of the resource. (Example: `143`)
-### getOwner()
+### getOwner() (REMOVED)
 Returns a `ResourceOwner`, the owner of the resource.
 ### getName()
 Returns the name of the resource, this is the title found on the product page. (Example: `Admin GUI Premium`)
